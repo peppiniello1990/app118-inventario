@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "118 Inventario",
+    "slug": "app118-inventario",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "it.app118.inventario"
+    },
+    "android": {
+      "package": "it.app118.inventario"
+    },
+    "plugins": []
+  }
+}
